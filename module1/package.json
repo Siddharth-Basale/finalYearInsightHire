@@ -1,0 +1,26 @@
+{
+  "name": "finalyearproject1",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "frontend": "npm --prefix Frontend run dev",
+    "node": "npm --prefix node-backend run start",
+    "py": "cd py-backend && .venv\\Scripts\\python.exe -m uvicorn main:app --host 0.0.0.0 --port 8000",
+    "dev": "concurrently -n \"FRONTEND,NODE,PYTHON\" -c \"blue,green,yellow\" \"npm run frontend\" \"npm run node\" \"npm run py\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "dependencies": {
+    "@clerk/backend": "^2.29.4",
+    "@clerk/clerk-sdk-node": "^4.13.23",
+    "axios": "^1.13.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "jwks-rsa": "^3.2.1",
+    "mongoose": "^9.1.5"
+  }
+}

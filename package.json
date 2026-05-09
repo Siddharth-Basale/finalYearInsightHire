@@ -1,0 +1,12 @@
+{
+  "name": "finalyear-main",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "setup:all": "powershell -ExecutionPolicy Bypass -File ./scripts/setup-all.ps1",
+    "dev:all": "concurrently -n \"AIMOCK,MODULE1,MEETING\" -c \"cyan,green,magenta\" \"npm --prefix aimockinterview run dev\" \"npm --prefix module1 run dev\" \"npm --prefix meeting-janus run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

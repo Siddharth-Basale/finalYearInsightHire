@@ -1,0 +1,142 @@
+{
+  "_id": "a4bfeb04-e8a2-48e9-9bc9-1a6a8bf96538",
+  "user_id": "69a110d1a00e9712e5732301",
+  "created_at": "2026-02-27T03:36:53.086677Z",
+  "vector_ids": {
+    "professional_summary": "prof_a4bfeb04-e8a2-48e9-9bc9-1a6a8bf96538",
+    "skills_matrix": "skills_a4bfeb04-e8a2-48e9-9bc9-1a6a8bf96538",
+    "project_portfolio": "project_a4bfeb04-e8a2-48e9-9bc9-1a6a8bf96538"
+  },
+  "pinecone_metadata": {
+    "candidate_id": "a4bfeb04-e8a2-48e9-9bc9-1a6a8bf96538",
+    "name": "Ashwini Candidate",
+    "seniority_level": "junior",
+    "highest_education": "BE",
+    "has_leadership": true
+  },
+  "name": "Ashwini Candidate",
+  "phone": "9359395693",
+  "mail": "thikoleashwini@gmail.com",
+  "social": {
+    "github": "https://github.com/ashu-2004",
+    "linkedin": "https://www.linkedin.com/in/ashwini-thikole-27a50b291",
+    "portfolio": ""
+  },
+  "education": [
+    {
+      "name": "Government College of Engineering and Research, Avasari Khurd",
+      "qualification": "Bachelor of Engineering in Computer Engineering",
+      "category": "Undergraduate",
+      "start": "Sep. 2023",
+      "end": "June 2026"
+    },
+    {
+      "name": "Abhinav Education Society’s College Of Engineering (Polytechnic)",
+      "qualification": "Diploma in Computer Engineering",
+      "category": "Diploma / Vocational Education",
+      "start": "Sep. 2020",
+      "end": "May 2023"
+    },
+    {
+      "name": "Yashwant Vidyalaya Mavadi K.P. Branch High School Pandeshwar",
+      "qualification": "SSC",
+      "category": "Secondary Education",
+      "start": "Jun. 2019",
+      "end": "Mar. 2020"
+    }
+  ],
+  "skills": [
+    "Java",
+    "C/C++",
+    "JavaScript",
+    "Python",
+    "PHP",
+    "HTML",
+    "CSS",
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "Bootstrap",
+    "MySQL",
+    "MongoDB",
+    "Data Structures and Algorithms",
+    "DBMS",
+    "Object Oriented Programming Language(OOP)",
+    "Visual Studio Code",
+    "GitHub",
+    "Dev-C++"
+  ],
+  "projects": [
+    {
+      "title": "InsightHire(Final Year Project)",
+      "description": "An AI-driven end-to-end recruitment platform consisting of four core modules: Interview Scheduler, Meeting Application, AI Interview Analyzer, and AI Mock Interview to automate the recruitment process.",
+      "project_skills": [
+        "React",
+        "FastAPI",
+        "Node.js",
+        "Deepgram",
+        "Janus",
+        "Groq",
+        "Gemini"
+      ]
+    },
+    {
+      "title": "SheLaunch",
+      "description": "An end-to-end platform with dedicated modules for Admin, Entrepreneur, Mentor, and Investor. A collaborative startup platform enabling real-time communication and LLM-based mentorship support for entrepreneurs.",
+      "project_skills": [
+        "MongoDB",
+        "Express.js",
+        "React",
+        "Node.js",
+        "WebSocket",
+        "Gen AI",
+        "LLM"
+      ]
+    },
+    {
+      "title": "Freelancing Project – Valine Agro",
+      "description": "A multi-level e-commerce platform for Valine Agro with modules for Admin, CCM, DM, and AM. A role-based system with automated user promotion and commission tracking using cron jobs.",
+      "project_skills": [
+        "MongoDB",
+        "Express.js",
+        "React",
+        "Node.js"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company_name": "DD Digital Solution Pvt. Ltd.",
+      "designation": "Junior React Developer Intern",
+      "description": "Led a 2-member developer team under the guidance of a mentor to deliver the Mauli Dairy System, covering modules for Super Admin, Admin, Delivery Personnel, Farmers, and End Users. Designed and implemented 80% of front-end components using React, and integrated 60+ REST APIs for real-time data operations.",
+      "experiance_skills": [
+        "React Js",
+        "Node Js",
+        "Javascript",
+        "Bootstrap",
+        "MySQL"
+      ],
+      "start": "Feb 2025",
+      "end": "May 2025"
+    },
+    {
+      "company_name": "Open Interface Software Solution Pvt. Ltd.",
+      "designation": "Software Developer Intern",
+      "description": "Expanded features to manage booking approvals, car inventory, brands, images, and detailed vehicle data, contributing to around 70% of the admin panel’s functionality. Executed booking functionality allowing users to reserve one or multiple cars and select custom date slots with admin-controlled confirmation.",
+      "experiance_skills": [
+        "HTML",
+        "CSS",
+        "Javascript",
+        "PHP"
+      ],
+      "start": "July 2022",
+      "end": "August 2022"
+    }
+  ],
+  "certifications": [],
+  "achievements": [
+    "Solved 200+ DSA Problems on LeetCode Profile",
+    "Consistently Secured First Rank at GCOEARA"
+  ],
+  "total_experience_years": 0.33
+}
